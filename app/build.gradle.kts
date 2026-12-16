@@ -31,6 +31,12 @@ android {
     packaging { jniLibs { useLegacyPackaging = true } }
 }
 
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.add("-Xskip-metadata-version-check")
+    }
+}
+
 dependencies {
     implementation("org.mozilla.geckoview:geckoview:159.0.20261022150525")
     implementation("androidx.appcompat:appcompat:1.7.0")
