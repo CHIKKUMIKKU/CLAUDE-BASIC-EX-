@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><script src="compat.js"></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light dark" name="color-scheme"/>
+<title>Snagly</title>
+<link href="m6/f3.css" rel="stylesheet"/>
+<link href="m8/h3.css" rel="stylesheet"/>
+<style>#vBulk{display:block!important}#vMain,#vDl{display:none!important}.vault-bar{display:none!important}</style></head>
+<body>
+<svg aria-hidden="true" height="0" style="position: absolute" width="0">
+<defs>
+<symbol id="i-bolt" viewbox="0 0 24 24">
+<path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z" fill="currentColor"></path>
+</symbol>
+<symbol id="i-box" viewbox="0 0 24 24">
+<path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M3.5 7.5L12 12l8.5-4.5M12 12v9" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-crown" viewbox="0 0 24 24">
+<path d="M3.5 8l4.5 4 4-6.5 4 6.5 4.5-4-1.5 10h-14z" fill="currentColor"></path>
+</symbol>
+<symbol id="i-mark" viewbox="0 0 32 32">
+<rect fill="currentColor" height="32" rx="9" width="32"></rect>
+<path d="M11 9.5l11 6.5-11 6.5z" fill="#fff"></path>
+</symbol>
+<symbol id="i-down" viewbox="0 0 24 24">
+<path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"></path>
+</symbol>
+<symbol id="i-cut" viewbox="0 0 24 24">
+<circle cx="6" cy="6" fill="none" r="2.5" stroke="currentColor" stroke-width="1.9"></circle>
+<circle cx="6" cy="18" fill="none" r="2.5" stroke="currentColor" stroke-width="1.9"></circle>
+<path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9"></path>
+</symbol>
+<symbol id="i-eye" viewbox="0 0 24 24">
+<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
+<circle cx="12" cy="12" fill="none" r="2.8" stroke="currentColor" stroke-width="2"></circle>
+</symbol>
+<symbol id="i-eye-off" viewbox="0 0 24 24">
+<path d="M4 4l16 16M9.9 5.8A9.6 9.6 0 0112 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 01-3.2 3.9M6.4 7.6A16 16 0 002.5 12S6 18.5 12 18.5c1.3 0 2.5-.3 3.5-.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-lock" viewbox="0 0 24 24">
+<rect fill="none" height="9.5" rx="2.2" stroke="currentColor" stroke-width="2" width="14" x="5" y="10.5"></rect>
+<path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5" fill="none" stroke="currentColor" stroke-width="2"></path>
+</symbol>
+<symbol id="i-gear" viewbox="0 0 24 24">
+<circle cx="12" cy="12" fill="none" r="3" stroke="currentColor" stroke-width="2"></circle>
+<path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</symbol>
+<symbol id="i-refresh" viewbox="0 0 24 24">
+<path d="M19 12a7 7 0 11-2.1-5M19 4v4h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-block" viewbox="0 0 24 24">
+<circle cx="12" cy="12" fill="none" r="8.5" stroke="currentColor" stroke-width="2"></circle>
+<path d="M6 18L18 6" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-link" viewbox="0 0 24 24">
+<path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.7l1-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-retry" viewbox="0 0 24 24">
+<path d="M4.5 12a7.5 7.5 0 107.5-7.5H8M8 1.5l-3.5 3 3.5 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-phone" viewbox="0 0 24 24">
+<rect fill="none" height="19" rx="2.2" stroke="currentColor" stroke-width="1.9" width="10" x="7" y="2.5"></rect>
+<path d="M10.5 18h3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-tv" viewbox="0 0 24 24">
+<rect fill="none" height="13" rx="2" stroke="currentColor" stroke-width="1.9" width="19" x="2.5" y="4.5"></rect>
+<path d="M8 20.5h8M12 17.5v3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.9"></path>
+</symbol>
+<symbol id="i-bookmark" viewbox="0 0 24 24">
+<path d="M6 4.5A2.5 2.5 0 018.5 2h7A2.5 2.5 0 0118 4.5v17l-6-4-6 4v-17z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
+</symbol>
+<symbol id="i-clock" viewbox="0 0 24 24">
+<circle cx="12" cy="12" fill="none" r="8.5" stroke="currentColor" stroke-width="1.9"></circle>
+<path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"></path>
+</symbol>
+<symbol id="i-search" viewbox="0 0 24 24">
+<circle cx="11" cy="11" fill="none" r="7" stroke="currentColor" stroke-width="2"></circle>
+<path d="M16.5 16.5L21 21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+<path d="M9.5 8.5l4 2.5-4 2.5z" fill="currentColor"></path>
+</symbol>
+</defs>
+</svg>
+<div class="app">
+<header class="top">
+<div class="brand">
+<img alt="" aria-hidden="true" class="mark" draggable="false" src="icons/128.png" style="object-fit: contain"/>
+<b>Snagly</b>
+</div>
+<div class="top-actions">
+</div>
+</header>
+<main aria-live="polite" id="main">
+<section class="view" id="vBulk">
+<div class="state warn" hidden="" id="bkBlocked">
+<svg aria-hidden="true" class="ic xl"><use href="#i-block"></use></svg>
+<b data-i18n="blockedTitle">Oopsie! Downloads are restricted on this site.</b>
+<p class="blk-ok" data-i18n="blockedSub">
+              Don't worry, this isn't an error!
+            </p>
+<p data-i18n="blockedSub2">
+              To follow Chrome Web Store policies, downloading is disabled on
+              major streaming platforms. Everything works as expected on other
+              websites.
+            </p>
+</div>
+<div id="bkBox">
+<div class="card bk-site-card">
+<label class="row-sw" style="margin-bottom: 0">
+<span>
+<b class="bk-site-title">Bulk selection window
+                    <em class="site-pill" id="bkSiteName"></em></b>
+<small>Pick and download multiple videos on this site.</small>
+</span>
+<span class="switch"><input id="bkSiteToggle" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+</div>
+<div class="card bk-acc-card">
+<button aria-controls="bkQBody" aria-expanded="false" class="card-h bk-acc-toggle" id="bkQToggle" type="button">
+<span class="card-t">Target quality</span>
+<span class="bk-acc-right"><span class="card-s" id="bkQNow"></span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="bkQBody">
+<div aria-label="Video quality" class="seg" id="bkQ" role="radiogroup">
+<button data-q="best" role="radio" type="button">Best</button>
+<button data-q="2160" role="radio" type="button">4K</button>
+<button data-q="1440" role="radio" type="button">
+                    1440p
+                  </button>
+<button data-q="1080" role="radio" type="button">
+                    1080p
+                  </button>
+<button data-q="720" role="radio" type="button">720p</button>
+<button data-q="480" role="radio" type="button">480p</button>
+<button data-q="360" role="radio" type="button">360p</button>
+</div>
+<div class="fb-box">
+<span class="fb-lbl">If exact quality is unavailable</span>
+<div aria-label="Fallback resolution order" class="fb-seg" id="bkFb" role="radiogroup">
+<button data-fb="lower-first" role="radio" type="button">
+                      Lower first
+                    </button>
+<button data-fb="higher-first" role="radio" type="button">
+                      Higher first
+                    </button>
+</div>
+</div>
+<p class="hint" id="bkQHint"></p>
+</div>
+</div>
+</div>
+<div class="bk-qhead">
+<span>Queue</span>
+<span class="bk-sum" id="bkSummary"> </span>
+<label class="q-conc-wrap" for="bkConcSel">
+<span>Parallel</span>
+<select aria-label="Bulk parallel downloads" class="q-conc-sel" id="bkConcSel">
+<option value="1">1</option>
+<option selected="" value="2">2</option>
+<option value="3">3</option>
+<option value="5">5</option>
+<option value="10">10</option>
+<option value="20">20</option>
+<option value="0">No limit</option>
+</select>
+</label>
+</div>
+<div class="dl-multi-bar" hidden="" id="bkMultiBar">
+<span id="bkMultiCountLbl"><b>0</b> selected</span>
+<div style="display: flex; gap: 5px; flex-wrap: wrap">
+<button class="mini" id="bkMultiAllBtn" type="button">
+                Select All
+              </button>
+<button class="mini" id="bkMultiClearBtn" type="button">
+                Clear
+              </button>
+<button class="mini" id="bkMultiSavePcBtn" type="button">
+                💾 Save to PC
+              </button>
+</div>
+</div>
+<div id="bkList"></div>
+<div class="bk-foot" id="bkFoot">
+<button class="mini" id="bkClear" type="button">
+              Clear finished</button><button class="mini" id="bkFolder" type="button">
+              Downloads folder
+            </button>
+</div><div id="jobs" style="margin-top:10px"></div>
+</section>
+</main>
+</div>
+<div aria-live="polite" class="snagly-toast" hidden="" id="snaglyToast" role="status"></div>
+<div aria-labelledby="confirmModalTitle" aria-modal="true" class="credit-modal-backdrop" hidden="" id="confirmActionModal" role="dialog">
+<div class="credit-modal">
+<div class="credit-modal-head">
+<h2 id="confirmModalTitle">Confirm action</h2>
+<button class="mini" id="confirmModalCancel" type="button">
+            Cancel
+          </button>
+</div>
+<p class="credit-sub" id="confirmModalMsg"></p>
+<div style="
+            display: flex;
+            gap: 8px;
+            justify-content: flex-end;
+            margin-top: 8px;
+          ">
+<button class="mini" id="confirmModalNo" type="button">Cancel</button>
+<button class="mini solid" id="confirmModalYes" type="button">
+            Continue
+          </button>
+</div>
+</div>
+</div>
+<div aria-hidden="true" hidden="" id="legacyStubs">
+<div id="adModeBar"></div>
+<input checked="" id="adModeToggle" type="checkbox"/>
+<button class="mini" id="addRuleBtn" type="button">
+                  + Add rule
+                </button>
+<input checked="" id="analyticsToggle" type="checkbox"/>
+<small id="autoLockHint"></small>
+<select class="set-sel" id="autoLockSel">
+<option value="1">1 min</option>
+<option value="2">2 min</option>
+<option value="5">5 min</option>
+<option selected="" value="0">Never</option>
+</select>
+<button class="mini" id="autoSortVaultBtn" title="Sort Vault files using Auto-Categorization rules" type="button">
+                  ✨ Auto-Sort
+                </button>
+<div id="bmPane"></div>
+<div id="bmRoot"></div>
+<select class="set-sel" id="caseModeSel">
+<option value="none">As detected</option>
+<option value="title">Title Case</option>
+<option value="lower">lowercase</option>
+<option value="upper">UPPERCASE</option>
+<option value="slug">kebab-case-slug</option>
+</select>
+<button class="btn danger-btn" id="cleanAllDataBtn" style="margin-top: 0" type="button">
+                Clean All Extension Data (Including Vault)
+              </button>
+<select aria-label="Filter by folder" class="org-sel" id="clipFolderFilter">
+<option value="ALL">All folders</option>
+</select>
+<input class="org-search" id="clipSearchInp" placeholder="Search saved downloads…" type="search"/>
+<select aria-label="Filter by tag" class="org-sel" id="clipTagFilter">
+<option value="ALL">All tags</option>
+</select>
+<select class="set-sel" id="concSel">
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="5">5</option>
+<option selected="" value="10">10 (Default)</option>
+<option value="20">20</option>
+<option value="0">No limit</option>
+</select>
+<button class="mini" id="crashClearBtn" type="button">
+                  Clear log
+                </button>
+<span id="crashCount"></span>
+<div id="crashLogWrap"></div>
+<pre id="crashPre"></pre>
+<input id="crashToggle" type="checkbox"/>
+<button class="mini bad" hidden="" id="decoyClear" type="button">
+                    Remove
+                  </button>
+<input id="decoyInput" inputmode="numeric" maxlength="4" placeholder="Decoy 4-digit PIN" type="password"/>
+<button class="mini solid" id="decoySave" type="button">
+                    Save decoy
+                  </button>
+<div id="decoyWrap"></div>
+<button class="mini solid" id="dlMultiShareBtn" type="button">
+                  📱 Share via QR
+                </button>
+<div id="dlOrgBar"></div>
+<button class="mini solid" id="dlPickFileBtn" type="button">
+                  📱 Choose Videos
+                </button>
+<input accept="video/*,audio/*,*/*" hidden="" id="dlPickFileInp" multiple="" type="file"/>
+<button aria-selected="false" id="dlShowBookmarksBtn" role="tab" type="button">
+<svg aria-hidden="true" class="ic">
+<use href="#i-bookmark"></use>
+</svg>
+<span>Bookmarks</span>
+</button>
+<input accept="video/mp4,video/webm,video/quicktime,video/*" hidden="" id="dlStudioFileInp" type="file"/>
+<button class="mini" id="dlStudioLocalBtn" type="button">
+                  ✨ Edit in Studio
+                </button>
+<button aria-selected="true" class="on" id="dlSubDlBtn" role="tab" type="button">
+              Downloads
+            </button>
+<button class="btn-s" data-i18n="exportSettings" id="exportSettingsBtn" type="button">
+                Export settings
+              </button>
+<div id="globalShield"></div>
+<button class="mini solid" data-i18n="shieldUnlock" id="globalUnlockBtn" type="button">
+            Show extension
+          </button>
+<input id="hideStorageToggle" type="checkbox"/>
+<button class="btn-s" data-i18n="importSettings" id="importSettingsBtn" type="button">
+                Import settings
+              </button>
+<input accept="application/json,.json" hidden="" id="importSettingsFile" type="file"/>
+<div id="newFolderBox"></div>
+<button class="mini" id="newFolderBtn" type="button">
+                  + Folder
+                </button>
+<input id="newFolderInp" maxlength="32" placeholder="Folder name (e.g. Reels, Work)" type="text"/>
+<button class="mini solid" id="newFolderSave" type="button">
+                  Create
+                </button>
+<p id="obDesc"></p>
+<div id="obDots"></div>
+<button class="mini solid" data-i18n="onboardNext" id="obNext" type="button">
+            Next
+          </button>
+<button class="mini" data-i18n="onboardSkip" id="obSkip" type="button">
+            Skip
+          </button>
+<span id="obStepLbl"></span>
+<b id="obTitle"></b>
+<div id="onboardCard"></div>
+<div id="pcPhoneSendCard"></div>
+<button aria-label="Lock Snagly" class="icon-btn" id="pinBtn" title="Lock Snagly" type="button">
+<svg class="ic"><use href="#i-lock"></use></svg>
+</button>
+<button class="mini bad" hidden="" id="pinClear" type="button">
+                  Delete PIN
+                </button>
+<input id="pinCurInput" inputmode="numeric" maxlength="4" placeholder="Current 4-digit PIN (required)" type="password"/>
+<div id="pinCurWrap"></div>
+<input id="pinInput" inputmode="numeric" maxlength="4" placeholder="4-digit PIN" type="password"/>
+<p id="pinMsg"></p>
+<button class="mini solid" id="pinSave" type="button">
+                  Save PIN
+                </button>
+<span id="pinTitle"></span>
+<button class="mini solid" id="proActivateBtn" style="margin-top: 8px" type="button">
+              Activate Pro
+            </button>
+<div id="proActiveBox"></div>
+<button aria-label="Free credits left today. Tap for Snagly Pro" class="credit-pill" id="proBtn" title="Free credits left today. Tap for Snagly Pro" type="button"></button>
+<button class="mini" id="proDeactivateBtn" type="button">
+            Deactivate this device
+          </button>
+<p id="proFeedback"></p>
+<div id="proFreeBox"></div>
+<input autocomplete="off" class="credit-url-inp" id="proKeyInp" placeholder="Paste your license key" spellcheck="false" type="text"/>
+<div id="proModal"></div>
+<button aria-label="Close" class="mini" id="proModalClose" type="button">
+            ✕
+          </button>
+<p id="proModalMsg"></p>
+<h2 id="proModalTitle"></h2>
+<button class="mini solid" id="proPlansBtn" style="width: 100%; padding: 9px 12px; justify-content: center" type="button">
+            Buy Yearly · $29.99
+          </button>
+<button class="pro-top" id="proTopBtn" title="Get Snagly Pro" type="button">
+<svg aria-hidden="true" fill="currentColor" height="14" viewbox="0 0 24 24" width="14">
+<path d="M2 7l5 4 5-7 5 7 5-4-2 11H4L2 7zm2 13h16v2H4z"></path></svg><span>Get Pro</span>
+</button>
+<span id="proTopLbl"></span>
+<button class="btn-s" id="replayOnboardBtn" type="button">
+                Quick guide
+              </button>
+<button class="btn-s" id="resetKeepVaultBtn" type="button">
+                Reset Extension (Keep Vault)
+              </button>
+<button class="btn primary" id="reviewGo" style="width: 100%" type="button">
+          ⭐ Give review
+        </button>
+<button class="mini" id="reviewLater" style="margin-top: 8px" type="button">
+          Maybe later
+        </button>
+<div id="reviewModal"></div>
+<div id="ruleList"></div>
+<div id="schedModeSeg"></div>
+<input class="set-inp" id="schedTimeInput" style="width: auto" type="time"/>
+<div id="schedTimeWrap"></div>
+<div id="sendPhoneModal"></div>
+<select class="set-sel" id="setAutoCatMode">
+<option value="platform">
+                  Platform (YouTube, Instagram, X…)
+                </option>
+<option value="type">Content Type (Music, Tutorials…)</option>
+<option value="channel">Channel / Creator Name</option>
+<option value="platform_type">Platform / Content Type</option>
+<option value="platform_channel">Platform / Channel</option>
+</select>
+<input id="setAutoCategorize" type="checkbox"/>
+<input checked="" id="setAutoConvertMp4" type="checkbox"/>
+<input checked="" id="setAutoTag" type="checkbox"/>
+<input id="setAutoTranslateSubs" type="checkbox"/>
+<kbd id="setBulkShortcutKbd"></kbd>
+<input id="setCryptoManifest" type="checkbox"/>
+<button class="mini" id="setEditBulkShortcut" type="button">
+                  Edit
+                </button>
+<button class="mini" id="setEditOpenShortcut" type="button">
+                  Edit
+                </button>
+<button class="mini" id="setEditShortcut" type="button">
+                  Edit
+                </button>
+<span id="setFormatSummary"></span>
+<span id="setNamingSummary"></span>
+<select class="set-sel" id="setNativeSubLang"></select>
+<kbd id="setOpenShortcutKbd"></kbd>
+<span id="setOrgSummary"></span>
+<input id="setPerSite" type="checkbox"/>
+<span id="setPinSummary"></span>
+<span id="setSchedSummary"></span>
+<kbd id="setShortcutKbd"></kbd>
+<span id="setSpeedSummary"></span>
+<input id="setTempDefault" type="checkbox"/>
+<select class="set-sel" id="setTempHoursSel">
+<option value="1">1 hour</option>
+<option value="6">6 hours</option>
+<option value="12">12 hours</option>
+<option value="24">24 hours</option>
+<option selected="" value="48">48 hours (Default)</option>
+<option value="72">72 hours</option>
+<option value="168">7 days</option>
+</select>
+<button class="mini bad" hidden="" id="setWmClearLogo" type="button">
+                  Remove Logo
+                </button>
+<input id="setWmEnabled" type="checkbox"/>
+<button class="mini" id="setWmLogoBtn" type="button">
+                  🖼 Upload Logo
+                </button>
+<input accept="image/png,image/jpeg,image/webp,image/*" hidden="" id="setWmLogoInp" type="file"/>
+<img id="setWmLogoPrev"/>
+<input id="setWmOpacity" max="100" min="15" type="range" value="85"/>
+<b id="setWmOpacityVal"></b>
+<select aria-label="Watermark position" class="set-sel" id="setWmPos" style="max-width: none; width: 100%">
+<option value="br">Bottom Right</option>
+<option value="bl">Bottom Left</option>
+<option value="tr">Top Right</option>
+<option value="tl">Top Left</option>
+<option value="c">Center</option>
+</select>
+<select aria-label="Watermark size" class="set-sel" id="setWmSize" style="max-width: none; width: 100%">
+<option value="sm">Small</option>
+<option selected="" value="md">Medium</option>
+<option value="lg">Large</option>
+</select>
+<span id="setWmSummary"></span>
+<input class="set-inp" id="setWmText" maxlength="60" placeholder="Creator handle or text (e.g. @yourhandle)" type="text"/>
+<p id="settingsMsg"></p>
+<div id="soloNote"></div>
+<button class="link" id="soloNoteMore" type="button">See Pro</button>
+<button aria-label="Close note" class="solo-note-x" id="soloNoteX" type="button">
+            ×
+          </button>
+<div id="spActiveBox"></div>
+<div id="spBgBar"></div>
+<i id="spBgFill"></i>
+<span id="spBgKicker"></span>
+<span id="spBgMeta"></span>
+<button class="mini solid" id="spBgOpenBtn" type="button">
+                Open QR
+              </button>
+<span id="spBgPct"></span>
+<button class="mini bad" id="spBgStopBtn" type="button">
+                Stop
+              </button>
+<span id="spBgTitle"></span>
+<button aria-label="Close" class="sp-close-x" id="spCloseBtn" type="button">
+            ×
+          </button>
+<button class="mini solid" data-i18n="spCopyLink" id="spCopyUrlBtn" type="button">
+                Copy link
+              </button>
+<div id="spDirectBox"></div>
+<button class="mini solid" data-i18n="spDirectCopyBtn" id="spDirectCopyBtn" type="button">
+                Copy Link
+              </button>
+<button class="sp-primary-btn" data-i18n="spDoneBtn" id="spDirectDoneBtn" type="button">
+              Done
+            </button>
+<p id="spDirectNote"></p>
+<div id="spDirectQrWrap"></div>
+<input aria-label="Phone download link" id="spDirectUrlInp" readonly="" type="text"/>
+<button class="btn quiet" hidden="" id="spDirectVaultFallbackBtn" type="button">
+              Download on PC first &amp; Share QR
+            </button>
+<p id="spDirectWarnNote"></p>
+<button class="sp-primary-btn" data-i18n="spDoneBtn" id="spDoneBtn" type="button">
+            Done
+          </button>
+<button class="btn quiet" hidden="" id="spErrDirectBtn" type="button">
+              Open Direct Link QR instead
+            </button>
+<button class="btn quiet" hidden="" id="spErrVaultBtn" type="button">
+              Save to Vault first
+            </button>
+<div id="spErrorBox"></div>
+<p id="spErrorText"></p>
+<button class="sp-primary-btn" id="spFilePickBtn" type="button">
+            Choose Video File(s)
+          </button>
+<input accept="video/*,audio/*,*/*" hidden="" id="spFilePickInp" multiple="" type="file"/>
+<span id="spModalKicker"></span>
+<h2 id="spModalTitle"></h2>
+<div id="spMultiBar"></div>
+<div id="spMultiList"></div>
+<div id="spMultiModeSeg"></div>
+<div id="spMultiNavRow"></div>
+<button class="mini" id="spMultiNextBtn" type="button">
+              Skip to Next →
+            </button>
+<span id="spMultiPosLbl"></span>
+<button class="mini" id="spMultiPrevBtn" type="button">
+              ← Prev
+            </button>
+<p id="spNetNote"></p>
+<span id="spP2pBytes"></span>
+<i id="spP2pProgFill"></i>
+<div id="spP2pProgWrap"></div>
+<span id="spP2pSpeed"></span>
+<div id="spPickerBox"></div>
+<button class="btn quiet" data-i18n="cancelBtn" id="spPickerCancelBtn" type="button">
+            Cancel
+          </button>
+<p id="spPickerTitle"></p>
+<div id="spQrWrap"></div>
+<button class="sp-primary-btn" data-i18n="spTryAgain" id="spRetryBtn" type="button">
+              Try Again
+            </button>
+<div id="spStageBox"></div>
+<button class="btn quiet" hidden="" id="spStageCancelBtn" style="width: 100%" type="button">
+            Cancel
+          </button>
+<p id="spStageHint"></p>
+<span id="spStageLabel"></span>
+<i id="spStageProgFill"></i>
+<div id="spStageProgWrap"></div>
+<p id="spStatusText"></p>
+<div id="spTroubleBox"></div>
+<button class="sp-trouble-link" data-i18n="spTroubleLink" id="spTroubleLink" type="button">
+            Trouble scanning?
+          </button>
+<input aria-label="Phone link" id="spUrlInp" readonly="" type="text"/>
+<input class="set-inp" id="speedCustom" max="500" min="0.2" placeholder="MB/s" step="0.5" type="number"/>
+<div id="speedCustomWrap"></div>
+<select class="set-sel" id="speedSel">
+<option data-i18n="speedUnlimited" value="0">Unlimited</option>
+<option value="1048576">1 MB/s</option>
+<option value="2097152">2 MB/s</option>
+<option value="5242880">5 MB/s</option>
+<option value="10485760">10 MB/s</option>
+<option value="custom">Custom (MB/s)</option>
+</select>
+<canvas id="stCanvas"></canvas>
+<button aria-label="Close Studio" class="sp-close-x" id="stCloseBtn" type="button">
+            ×
+          </button>
+<button class="sp-primary-btn" id="stExportBtn" style="min-height: 38px" type="button">
+          Process &amp; Save MP4
+        </button>
+<button class="mini" id="stFlipHBtn" type="button">↔ Flip H</button>
+<span id="stModalKicker"></span>
+<h2 id="stModalTitle"></h2>
+<span id="stOrientLbl"></span>
+<input aria-label="Move crop forward or back" id="stPan" max="100" min="0" type="range" value="50"/>
+<div id="stPanWrap"></div>
+<div id="stPaneWm"></div>
+<div id="stPaneXform"></div>
+<button class="mini solid" id="stPlayBtn" type="button">
+              ▶ Play
+            </button>
+<div id="stRatioSeg"></div>
+<button class="mini" id="stRotLeftBtn" type="button">↺ -90°</button>
+<button class="mini" id="stRotRightBtn" type="button">
+              ↻ +90°
+            </button>
+<input class="st-seek" id="stSeek" max="1000" min="0" type="range" value="0"/>
+<input id="stSplitChk" type="checkbox"/>
+<div id="stSubTabs"></div>
+<span id="stTimeLbl"></span>
+<input id="stTrimEnd" type="text" value="0:00"/>
+<p id="stTrimLocalNote"></p>
+<input id="stTrimStart" type="text" value="0:00"/>
+<video id="stVideo"></video>
+<button class="mini bad" hidden="" id="stWmClearLogo" type="button">
+              Remove Logo
+            </button>
+<input id="stWmEnabled" type="checkbox"/>
+<button class="mini" id="stWmLogoBtn" type="button">
+              🖼 Upload Logo
+            </button>
+<input accept="image/png,image/jpeg,image/webp,image/*" hidden="" id="stWmLogoInp" type="file"/>
+<img id="stWmLogoPrev"/>
+<input id="stWmOpacity" max="100" min="15" type="range" value="85"/>
+<b id="stWmOpacityVal"></b>
+<select aria-label="Studio watermark position" class="set-sel" id="stWmPos" style="max-width: none; width: 100%">
+<option value="br">Bottom Right</option>
+<option value="bl">Bottom Left</option>
+<option value="tr">Top Right</option>
+<option value="tl">Top Left</option>
+<option value="c">Center</option>
+</select>
+<button class="mini" id="stWmSaveDefaultBtn" type="button">
+            Save as Default Watermark
+          </button>
+<select aria-label="Studio watermark size" class="set-sel" id="stWmSize" style="max-width: none; width: 100%">
+<option value="sm">Small</option>
+<option selected="" value="md">Medium</option>
+<option value="lg">Large</option>
+</select>
+<input class="set-inp" id="stWmText" maxlength="60" placeholder="@handle or creator text" type="text"/>
+<input id="stripMetaChk" type="checkbox"/>
+<div id="tokenRow"></div>
+<input class="set-inp" id="tplInput" placeholder="{title} {resolution}" type="text"/>
+<p id="tplPreview"></p>
+<button class="mini" id="unlockCancel" type="button">Cancel</button>
+<p id="unlockErr"></p>
+<button class="mini solid" data-i18n="unlockBtn" id="unlockGo" type="button">
+            Unlock
+          </button>
+<input id="unlockInput" inputmode="numeric" maxlength="4" placeholder="4-digit PIN" type="password"/>
+<div id="unlockPanel"></div>
+<div id="videoStudioModal"></div>
+<nav aria-label="Sections" class="tabs" id="tabs" role="tablist">
+<button aria-selected="true" class="on" data-i18n="tabVideos" data-v="vMain" role="tab">
+          Videos
+        </button>
+<button aria-selected="false" data-v="vBulk" role="tab">
+<span data-i18n="tabBulk">Bulk</span>
+<span class="badge" hidden="" id="bcnt"></span>
+</button>
+<button aria-selected="false" data-v="vDl" role="tab">
+<span data-i18n="tabDownloads">Downloads</span>
+<span class="badge" hidden="" id="cnt"></span>
+</button>
+</nav><section class="view" id="vMain">
+<div class="toolbar" id="toolbar">
+<label class="switch"><input id="auto" type="checkbox"/><span aria-hidden="true" class="trk"></span><span data-i18n="autoRefresh">Auto-refresh</span></label>
+<div class="tb-right">
+<button class="mini" id="pasteUrlBtn" title="Load a video webpage, .m3u8, .mpd or .mp4 URL" type="button">
+<svg class="ic"><use href="#i-link"></use></svg><span data-i18n="pasteUrlBtn">Paste URL</span>
+</button>
+<button aria-label="Refresh" class="mini" id="refresh" title="Refresh detected streams" type="button">
+<svg class="ic"><use href="#i-refresh"></use></svg>
+</button>
+</div>
+</div>
+<div class="site-control-bar" hidden="" id="siteControlBar">
+<div class="site-bar-meta">
+<span class="site-bar-host" id="siteBarHost"></span>
+<span class="site-mode-pill" data-i18n="scannedOnceBadge" id="siteBarBadge">Scanned for this visit</span>
+</div>
+<label class="switch" title="Remember this site for automatic video detection on future visits">
+<input id="siteRememberToggle" type="checkbox"/>
+<span aria-hidden="true" class="trk"></span>
+<span data-i18n="rememberSiteShort">Remember</span>
+</label>
+</div>
+<div class="search-bar" hidden="" id="videoFilterBar">
+<input id="vidSearchInp" placeholder="Search videos by title or site…" type="search"/>
+<select aria-label="Filter stream type" id="vidTypeSel">
+<option selected="" value="video">Video</option>
+<option value="all">All</option>
+<option value="audio">Audio</option>
+<option value="live">Live</option>
+</select>
+<select aria-label="Sort streams" id="vidSortSel">
+<option value="best">Best</option>
+<option value="res">Resolution</option>
+<option value="size">Size</option>
+<option value="dur">Duration</option>
+</select>
+</div>
+<div class="paste-box" hidden="" id="pasteUrlBox">
+<input autocomplete="off" id="pasteUrlInp" placeholder="Paste video page URL, .m3u8, .mpd, or .mp4 link…" spellcheck="false" type="url"/>
+<button class="mini solid" data-i18n="pasteUrlGo" id="pasteUrlGo" type="button">
+              Load
+            </button>
+</div>
+<div class="confirm-bar" hidden="" id="confirmBar"></div>
+<button class="banner" hidden="" id="newBanner" type="button">
+<span id="newBtn"></span>
+</button>
+<div aria-live="polite" class="ad-wait-badge" hidden="" id="adWaitBadge" role="status">
+<span aria-hidden="true" class="spin"></span><span>Pre-roll ad playing, waiting for main video...</span>
+</div>
+<div class="state scan-card" hidden="" id="scanPrompt">
+<div aria-hidden="true" class="scan-hero-icon">
+<svg class="ic"><use href="#i-search"></use></svg>
+</div>
+<div class="scan-host-pill" id="scanHostLbl"></div>
+<b data-i18n="scanPromptTitle">Scan this site for videos?</b>
+<p data-i18n="scanPromptSub">
+              Snagly stays paused until you choose to scan a site.
+            </p>
+<label class="scan-rem-row">
+<span class="scan-rem-txt">
+<span class="scan-rem-title" data-i18n="rememberSiteLabel">Auto-detect on this site</span>
+<small>Scan automatically on future visits</small>
+</span>
+<span class="switch"><input id="scanRememberChk" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+<div class="scan-actions">
+<button class="btn primary" id="scanSiteBtn" type="button">
+<svg class="ic"><use href="#i-search"></use></svg><span data-i18n="scanSiteBtn">Scan this site</span>
+</button>
+<div class="scan-or"><span>or</span></div>
+<button class="btn paste-alt" id="scanPasteUrlBtn" type="button">
+<svg class="ic"><use href="#i-link"></use></svg><span data-i18n="pasteUrlBtn">Paste URL</span>
+</button>
+</div>
+<div class="scan-privacy-note">
+<svg aria-hidden="true" class="ic"><use href="#i-lock"></use></svg><span>Private by default · Scans only when you click</span>
+</div>
+</div>
+<div class="state" hidden="" id="busy">
+<span aria-hidden="true" class="spin"></span><b data-i18n="findingVideos">Finding videos…</b>
+</div>
+<div class="state empty-card" hidden="" id="empty">
+<div aria-hidden="true" class="scan-hero-icon subtle">
+<svg class="ic"><use href="#i-search"></use></svg>
+</div>
+<b data-i18n="emptyTitle" id="emptyT">No video detected yet</b>
+<p data-i18n="emptySub" id="emptyS">
+              Play a video on this page or paste a stream URL above.
+            </p>
+<div class="empty-actions">
+<button class="btn quiet" id="emptyRefresh" type="button">
+<svg class="ic"><use href="#i-refresh"></use></svg><span data-i18n="checkAgain">Check again</span>
+</button>
+</div>
+</div>
+<div class="state warn" hidden="" id="blocked">
+<svg aria-hidden="true" class="ic xl"><use href="#i-block"></use></svg>
+<b data-i18n="blockedTitle">Oopsie! Downloads are restricted on this site.</b>
+<p class="blk-ok" data-i18n="blockedSub">
+              Don't worry, this isn't an error!
+            </p>
+<p data-i18n="blockedSub2">
+              To follow Chrome Web Store policies, downloading is disabled on
+              major streaming platforms. Everything works as expected on other
+              websites.
+            </p>
+</div>
+<div hidden="" id="list"></div>
+</section><section class="view" hidden="" id="vDl">
+<div id="dlMainPane">
+<div class="org-card" hidden="" id="pcSaveLocCard">
+<div class="pc-loc-row">
+<div style="min-width: 0; flex: 1">
+<span style="display: block; font-size: 11px; color: var(--mute)">Save to PC Location</span>
+<strong id="dlPcLocLbl" style="
+                      font-size: 12px;
+                      display: block;
+                      overflow: hidden;
+                      text-overflow: ellipsis;
+                      white-space: nowrap;
+                    ">Downloads / Snagly</strong>
+</div>
+<div style="display: flex; gap: 5px; flex: none">
+<button class="mini solid" id="dlChooseDirBtn" type="button">
+                    Choose Folder
+                  </button>
+<button class="mini" hidden="" id="dlClearDirBtn" type="button">
+                    Reset
+                  </button>
+</div>
+</div>
+<p class="hint save-msg" hidden="" id="saveStatusMsg" style="margin-top: 5px"></p>
+</div>
+<div class="dl-multi-bar" hidden="" id="dlMultiShareBar">
+<span id="dlMultiCountLbl"><b>0</b> selected</span>
+<div style="display: flex; gap: 5px; flex-wrap: wrap">
+<button class="mini" id="dlMultiAllBtn" type="button">
+                  Select All
+                </button>
+<button class="mini" id="dlMultiClearBtn" type="button">
+                  Clear
+                </button>
+<button class="mini" id="dlMultiSavePcBtn" type="button">
+                  💾 Save to PC
+                </button>
+</div>
+</div>
+<div class="dl-qhead" hidden="" id="dlQueueBar">
+<span>Download Queue</span>
+<label class="q-conc-wrap" for="dlConcSel">
+<span>Parallel</span>
+<select aria-label="Parallel downloads" class="q-conc-sel" id="dlConcSel">
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="5">5</option>
+<option selected="" value="10">10</option>
+<option value="20">20</option>
+<option value="0">No limit</option>
+</select>
+</label>
+</div>
+
+<div class="storage-card" hidden="" id="storageCard">
+<div class="storage-head">
+<span>Local Vault Storage</span>
+<strong id="storageLabel">0 MB / 61.0 GB used</strong>
+</div>
+<div aria-label="Vault storage bar" class="prog storage-bar">
+<i id="storageFill" style="width: 0%"></i>
+</div>
+<div class="storage-legend">
+<span class="leg-used"><i></i>Used area</span>
+<span class="leg-free"><i></i>Available area</span>
+</div>
+<p class="storage-warn">
+                Videos are stored locally in Chrome. Clearing browser cache or
+                uninstalling will delete them.
+              </p>
+</div>
+</div>
+</section><section class="settings-wrap" hidden="" id="settingsPanel">
+<div class="set-head">
+<b data-i18n="settingsTitle">Settings</b>
+<button class="mini" id="settingsClose" type="button">Done</button>
+</div>
+<div class="card bk-acc-card">
+<button aria-controls="setSaveLocBody" aria-expanded="false" class="card-h bk-acc-toggle" id="setSaveLocToggle" type="button">
+<span class="card-t">PC Save Location</span>
+<span class="bk-acc-right"><span class="card-s" id="setSaveLocSummary">Snagly</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="setSaveLocBody">
+<div class="pc-loc-row">
+<span id="setPcLocLbl" style="
+                  font-size: 12px;
+                  color: var(--ink);
+                  font-weight: 600;
+                  overflow: hidden;
+                  text-overflow: ellipsis;
+                  white-space: nowrap;
+                ">Downloads / Snagly</span>
+<div style="display: flex; gap: 5px; flex: none">
+<button class="mini solid" id="setChooseDirBtn" type="button">
+                  Choose Folder
+                </button>
+<button class="mini" hidden="" id="setClearDirBtn" type="button">
+                  Reset
+                </button>
+</div>
+</div>
+<label class="path" style="margin-top: 8px; margin-bottom: 4px">
+<span class="path-pre">Downloads /</span>
+<input id="setSubfolderInp" maxlength="80" placeholder="Snagly" spellcheck="false" type="text"/>
+</label>
+<p class="hint" style="margin-top: 2px">
+              Choose any PC folder once. Save to PC writes directly there
+              without asking every time.
+            </p>
+<label class="row-sw" style="margin-top: 10px">
+<span><b>Auto-remove from extension after Save to PC</b><small>Prevents duplicate copies &amp; double disk usage</small></span>
+<span class="switch"><input checked="" id="setAutoRemove" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+</div>
+</div>
+<div class="card bk-acc-card" id="rememberedSitesCard">
+<button aria-controls="remSitesBody" aria-expanded="false" class="card-h bk-acc-toggle" id="remSitesToggle" type="button">
+<span class="card-t" data-i18n="remSitesTitle">Remembered Auto-Detect Sites</span>
+<span class="bk-acc-right"><span class="card-s" id="remSitesCount">0 sites</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="remSitesBody">
+<div class="rem-sites-top">
+<p class="hint" data-i18n="remSitesDesc">
+                Websites listed here scan automatically when visited. All other
+                sites stay paused until you click Scan this site.
+              </p>
+<button class="mini bad" data-i18n="remSitesClearAll" hidden="" id="remSitesClearBtn" type="button">
+                Clear all
+              </button>
+</div>
+<div class="rem-sites-list" id="remSitesList"></div>
+</div>
+</div>
+<div class="card bk-acc-card">
+<button aria-controls="setLookBody" aria-expanded="false" class="card-h bk-acc-toggle" id="setLookToggle" type="button">
+<span class="card-t">Theme &amp; Language</span>
+<span class="bk-acc-right"><span class="card-s" id="setLookSummary">System</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="setLookBody">
+<div class="set-row">
+<span class="set-lbl" data-i18n="themeLabel">Theme</span>
+<div class="fb-seg" id="themeSeg">
+<button data-theme="system" type="button">System</button>
+<button data-theme="light" type="button">Light</button>
+<button data-theme="dark" type="button">Dark</button>
+</div>
+</div>
+<div class="set-row" style="margin-top: 10px">
+<span class="set-lbl" data-i18n="langLabel">Language</span>
+<select class="set-sel" id="langSel"></select>
+</div>
+</div>
+</div>
+<div class="card bk-acc-card">
+<button aria-controls="setQualBody" aria-expanded="false" class="card-h bk-acc-toggle" id="setQualToggle" type="button">
+<span class="card-t">Quality &amp; Instant Download</span>
+<span class="bk-acc-right"><span class="card-s" id="setQualSummary">Ask</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="setQualBody">
+<div class="set-row" style="margin-bottom: 10px">
+<span><b class="set-lbl" style="display: block">Default quality</b><small style="font-size: 11px; color: var(--mute)">Show only your quality. If it is missing, show one higher and
+                  one lower.</small></span>
+<select class="set-sel" id="defQualitySel">
+<option value="ask">Ask every time</option>
+<option value="best">Best available</option>
+<option value="1080">1080p</option>
+<option value="720">720p</option>
+<option value="480">480p</option>
+<option value="360">360p</option>
+</select>
+</div>
+<label class="row-sw" style="margin-bottom: 0">
+<span><b>Instant download</b><small>Opening Snagly starts the main video at your default
+                  quality</small></span>
+<span class="switch"><input id="instantChk" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+</div>
+</div>
+<div class="card bk-acc-card">
+<button aria-controls="setPrivBody" aria-expanded="false" class="card-h bk-acc-toggle" id="setPrivToggle" type="button">
+<span class="card-t">Notifications</span>
+<span class="bk-acc-right"><span class="card-s" hidden="" id="setPrivSummary">Lock: Never</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="setPrivBody">
+<label class="row-sw">
+<span><b data-i18n="notifLabel">Completion notifications</b><small>Show a notification when a download finishes</small></span>
+<span class="switch"><input checked="" id="notifToggle" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+</div>
+</div>
+</section><button aria-label="Settings" class="icon-btn" id="settingsBtn" title="Settings" type="button">
+<svg class="ic"><use href="#i-gear"></use></svg>
+</button><div aria-label="Window mode" class="ui-seg" id="uiModeSeg" role="group" title="Switch between toolbar Popup and docked Side panel">
+<button aria-pressed="true" data-uimode="popup" type="button">
+              Popup
+            </button>
+<button aria-pressed="false" data-uimode="side" type="button">
+              Side
+            </button>
+</div><div class="card bk-acc-card">
+<button aria-controls="bkSaveBody" aria-expanded="false" class="card-h bk-acc-toggle" id="bkSaveToggle" type="button">
+<span class="card-t">Save location</span>
+<span class="bk-acc-right"><span class="card-s" id="bkStorageLbl">Extension Vault</span><span aria-hidden="true" class="bk-chev">▾</span></span>
+</button>
+<div class="bk-acc-body" hidden="" id="bkSaveBody">
+<label class="row-sw">
+<span><b>Keep inside Extension Vault</b><small>Stored inside extension; enables Pause/Resume</small></span>
+<span class="switch"><input checked="" id="bkVault" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+<div id="bkFolderWrap">
+<label class="path" for="bkFolderInput">
+<span class="path-pre">Downloads /</span>
+<input id="bkFolderInput" maxlength="120" placeholder="Snagly" spellcheck="false" type="text"/>
+</label>
+<label class="row-sw">
+<span><b data-i18n="perSiteFolderLabel">Organize into per-site subfolders</b><small data-i18n="perSiteFolderSub">Saves into Snagly/&lt;site&gt;/</small></span>
+<span class="switch"><input id="bkPerSite" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+<label class="row-sw" style="margin-bottom: 0">
+<span><b>Ask where to save each file</b><small>Opens Save As dialog</small></span>
+<span class="switch"><input id="bkAsk" type="checkbox"/><span aria-hidden="true" class="trk"></span></span>
+</label>
+</div>
+</div>
+</div><div class="card">
+<div class="card-h">
+<span class="card-t">Add videos</span>
+</div>
+<div class="bk-row">
+<button class="btn-s primary" id="bkAddPage" type="button">
+                  ＋ Add this page
+                </button>
+<button class="btn-s" id="bkScanBtn" type="button">
+                  Page videos
+                </button>
+<button class="btn-s" id="bkPasteBtn" type="button">
+                  Paste links
+                </button>
+</div>
+<div hidden="" id="bkScanBox">
+<div class="bk-head">
+<span id="bkScanTitle">Videos on page</span>
+<div style="display: flex; gap: 5px; flex-wrap: wrap">
+<button class="btn-s primary" id="bkScanGo" type="button">
+                      Download selected
+                    </button>
+</div>
+</div>
+<div id="bkScanList"></div>
+</div>
+<div hidden="" id="bkPasteBox">
+<textarea id="bkPasteText" placeholder="Paste one video page URL per line" rows="4"></textarea>
+<div class="bk-row" style="margin-top: 8px">
+<button class="btn-s primary" id="bkPasteAdd" type="button">
+                    Add to queue
+                  </button>
+</div>
+</div>
+</div></div>
+<script src="m1/a1.js"></script>
+<script src="m1/a4.js"></script>
+<script src="m1/a2.js"></script>
+<script src="m1/a3.js"></script>
+<script src="m1/a8.js"></script>
+<script src="m3/c1.js"></script>
+<script src="m3/c2.js"></script>
+<script src="m1/a5.js"></script>
+<script src="m3/c3.js"></script>
+<script src="m3/c4.js"></script>
+<script src="m3/c5.js"></script>
+<script src="m1/a7.js"></script>
+<script src="m1/a6.js"></script>
+<script src="m4/d2.js"></script>
+<script src="m6/f1.js"></script>
+<script src="m8/h4.js"></script>
+</body>
+</html>

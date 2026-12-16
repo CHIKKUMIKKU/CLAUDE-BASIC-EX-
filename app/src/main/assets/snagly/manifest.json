@@ -1,0 +1,85 @@
+{
+  "manifest_version": 3,
+  "name": "Snagly: Video Downloader",
+  "version": "3.0.2",
+  "description": "Detects videos on any website. Download from the page, or bulk-download many at once. 100% free.",
+  "permissions": [
+    "webRequest",
+    "storage",
+    "unlimitedStorage",
+    "downloads",
+    "scripting",
+    "tabs",
+    "declarativeNetRequest",
+    "alarms",
+    "idle",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": [
+      "compat.js",
+      "m1/a1.js",
+      "m1/a2.js",
+      "m1/a3.js",
+      "m1/a8.js",
+      "m3/c1.js",
+      "m3/c2.js",
+      "m3/c3.js",
+      "m3/c4.js",
+      "m3/c5.js",
+      "m1/a5.js",
+      "m1/a7.js",
+      "m1/a6.js",
+      "m8/h6.js",
+      "m8/h1.js",
+      "m2/b1.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "m7/g1.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "Snagly",
+    "default_popup": "p1.html?popup=1"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "commands": {
+    "open_panel": {
+      "suggested_key": {
+        "default": "Alt+Shift+D"
+      },
+      "description": "Open Snagly"
+    },
+    "toggle_bulk_bar": {
+      "suggested_key": {
+        "default": "Alt+Shift+B"
+      },
+      "description": "Toggle the Snagly bulk selection bar on the current website"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "snagly@snagly.local",
+      "strict_min_version": "128.0"
+    }
+  }
+}

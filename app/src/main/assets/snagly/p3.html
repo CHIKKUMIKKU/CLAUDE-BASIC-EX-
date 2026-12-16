@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><script src="compat.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Snagly: Choose Download Folder</title>
+<style>
+  :root{--bg:#f8fafc;--surface:#ffffff;--ink:#0f172a;--mute:#64748b;--line:#e2e8f0;--accent:#2563eb;--ok:#16a34a;--bad:#dc2626}
+  @media (prefers-color-scheme:dark){:root{--bg:#0b1120;--surface:#111827;--ink:#f8fafc;--mute:#94a3b8;--line:#1e293b;--accent:#3b82f6;--ok:#22c55e;--bad:#f87171}}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px}
+  .card{width:100%;max-width:440px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center}
+  h1{margin:0 0 8px;font-size:18px}
+  p{margin:0 0 18px;color:var(--mute);font-size:13px}
+  button{border:0;background:var(--accent);color:#fff;border-radius:9px;padding:10px 18px;font:600 13.5px inherit;cursor:pointer}
+  button.sec{background:transparent;color:var(--mute);border:1px solid var(--line);margin-left:8px}
+  .msg{margin-top:14px;font-size:12.5px;font-weight:600}
+  .msg.ok{color:var(--ok)}.msg.err{color:var(--bad)}
+</style></head>
+<body>
+  <div class="card">
+    <h1 id="title">Choose PC Download Folder</h1>
+    <p id="desc">Chrome requires folder selection to run from a full browser tab. Pick your folder once and Snagly will save directly there.</p>
+    <div>
+      <button id="pickBtn" type="button">Select Folder</button>
+      <button id="closeBtn" class="sec" type="button">Close</button>
+    </div>
+    <div id="msg" class="msg"></div>
+  </div>
+  <script src="m1/a6.js"></script>
+  <script src="m6/f2.js"></script>
+</body>
+</html>
